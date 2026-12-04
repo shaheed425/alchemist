@@ -2,7 +2,11 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://alchemist-backend-theta.vercel.app/api/:path*"
+      "destination": "https://alchemistback.vercel.app/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://alchemistback.vercel.app/uploads/:path*"
     },
     {
       "source": "/(.*)",
