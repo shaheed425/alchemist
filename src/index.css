@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: 'Century Gothic', 'Jost', 'Outfit', 'Noto Sans Malayalam', system-ui, sans-serif;
+    font-size: 11pt;
+    color: #18251e;
+    background-color: #f7f7ef;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.container-editorial {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+/* Enforce Century Gothic 11pt body & 14pt Bold headings */
+p {
+  font-size: 11pt;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Century Gothic', 'Jost', 'Outfit', 'Noto Sans Malayalam', system-ui, sans-serif;
+  font-weight: 700;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 14pt;
+  line-height: 1.35;
+}
+
+/* Mobile: smaller description text */
+.hero-description {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+@media (min-width: 640px) {
+  .hero-description {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-description {
+    font-size: 16.5px;
+  }
+}
+
+/* Base card — desktop sizing */
+.hero-feature-card {
+  background: linear-gradient(
+    145deg,
+    rgba(18, 55, 38, 0.78),
+    rgba(12, 40, 28, 0.65)
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 250ms ease, border-color 250ms ease, background 250ms ease;
+}
+
+.hero-feature-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(229, 188, 70, 0.55);
+}
+
+/* Scale bg image on hover */
+.hero-feature-card:hover img {
+  transform: scale(1.06);
+}
+
+.hero-feature-card h2 {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.3px;
+  color: #ffffff;
+}
+
+.hero-feature-card p {
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* Mobile compact card override — applied via --mobile modifier class */
+@media (max-width: 639px) {
+  .hero-feature-card--mobile {
+    border-radius: 12px;
+    border-color: rgba(229, 188, 70, 0.28);
+    padding: 10px 9px;
+    min-height: 106px;
+  }
+
+  .hero-feature-card--mobile h2 {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-feature-card--mobile p {
+    font-size: 10.5px;
+    font-weight: 400;
+    line-height: 1.32;
+    color: rgba(255, 255, 255, 0.85);
+  }
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-forest px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-forest-light focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2 disabled:opacity-50;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-gold px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-gold-hover focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2 disabled:opacity-50;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border border-forest/30 bg-transparent px-5 py-2.5 text-sm font-medium text-forest transition-colors hover:border-forest hover:bg-forest/5 focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2;
+}
+
