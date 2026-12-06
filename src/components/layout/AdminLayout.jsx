@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom';
 import {
   LayoutDashboard,
   Images,
+  CalendarDays,
   Camera,
   Flower2,
   ClipboardList,
@@ -21,6 +22,7 @@ import { Seo } from '../common/Seo.jsx';
 const NAV_ITEMS = [
   { to: '/admin/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { to: '/admin/carousel', label: 'Homepage Carousel', icon: Images },
+  { to: '/admin/upcoming-programs', label: 'Upcoming Programs', icon: CalendarDays },
   { to: '/admin/gallery', label: 'Gallery', icon: Camera },
   { to: '/admin/yoga-classes', label: 'Yoga Classes', icon: Flower2 },
   { to: '/admin/yoga-registrations', label: 'Yoga Registrations', icon: ClipboardList },

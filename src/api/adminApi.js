@@ -29,6 +29,20 @@ export const adminApi = {
   reorderPosters: (order) =>
     apiClient.patch('/admin/homepage/posters/reorder', { order }).then((r) => r.data),
 
+  // Upcoming Programs Posters (single image field, supports bulk multi-upload)
+  getUpcomingPrograms: () => apiClient.get('/admin/upcoming-programs').then((r) => r.data),
+  uploadUpcomingPrograms: (formData, onUploadProgress) =>
+    apiClient
+      .post('/admin/upcoming-programs', formData, {
+        headers: { 'Content-Type': 'multipart/form-data' },
+        onUploadProgress,
+      })
+      .then((r) => r.data),
+  updateUpcomingProgram: (id, payload) =>
+    apiClient.patch(`/admin/upcoming-programs/${id}`, payload).then((r) => r.data),
+  deleteUpcomingProgram: (id) =>
+    apiClient.delete(`/admin/upcoming-programs/${id}`).then((r) => r.data),
+
   // Gallery
   getGallery: () => apiClient.get('/admin/gallery').then((r) => r.data),
   createGalleryItem: (formData) =>

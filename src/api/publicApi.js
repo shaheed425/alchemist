@@ -2,6 +2,7 @@ import { apiClient } from './client.js';
 
 export const publicApi = {
   getHomepagePosters: () => apiClient.get('/homepage/posters').then((r) => r.data),
+  getUpcomingPrograms: () => apiClient.get('/upcoming-programs').then((r) => r.data),
   getGallery: () => apiClient.get('/gallery').then((r) => r.data),
   getYogaClasses: () => apiClient.get('/yoga/classes').then((r) => r.data),
   getYogaClassBySlug: (slug) => apiClient.get(`/yoga/classes/${slug}`).then((r) => r.data),

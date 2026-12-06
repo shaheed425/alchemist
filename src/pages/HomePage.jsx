@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { Seo } from '../components/common/Seo.jsx';
 import { HomepageCarousel } from '../components/home/HomepageCarousel.jsx';
+import { UpcomingProgramsSection } from '../components/home/UpcomingProgramsSection.jsx';
 import { YogaSection } from '../components/home/YogaSection.jsx';
 import {
   ABOUT_CONTENT,
@@ -117,7 +118,10 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 03. Our Social Projects & Initiatives */}
+      {/* 03. Dynamic Upcoming Programs Poster Carousel (Flipkart-style) */}
+      <UpcomingProgramsSection />
+
+      {/* 04. Our Social Projects & Initiatives */}
       <section id="social-initiatives" className="border-y border-forest/10 bg-ivory py-16 sm:py-20">
         <div className="container-editorial">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">

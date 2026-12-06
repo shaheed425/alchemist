@@ -84,6 +84,11 @@ const AdminDonationSettingsPage = lazy(() =>
     default: m.AdminDonationSettingsPage,
   }))
 );
+const AdminUpcomingProgramsPage = lazy(() =>
+  import('./pages/admin/AdminUpcomingProgramsPage.jsx').then((m) => ({
+    default: m.AdminUpcomingProgramsPage,
+  }))
+);
 
 function PageLoader() {
   return (
@@ -134,6 +139,7 @@ export default function App() {
                   <Route index element={<Navigate to="/admin/dashboard" replace />} />
                   <Route path="dashboard" element={<AdminDashboardPage />} />
                   <Route path="carousel" element={<AdminCarouselPage />} />
+                  <Route path="upcoming-programs" element={<AdminUpcomingProgramsPage />} />
                   <Route path="gallery" element={<AdminGalleryPage />} />
                   <Route path="yoga-classes" element={<AdminYogaClassesPage />} />
                   <Route path="yoga-registrations" element={<AdminYogaRegistrationsPage />} />
