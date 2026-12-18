@@ -49,7 +49,7 @@ export function Footer() {
               {t.footer.learningHeading}
             </h3>
             <ul className="mt-2 space-y-1.5 text-xs text-white/80 md:mt-4 md:space-y-2.5 md:text-sm">
-              <li><Link to="/courses" className="hover:text-white">All 12 Courses</Link></li>
+              <li><Link to="/courses" className="hover:text-white">All 13 Courses</Link></li>
               <li><Link to="/yoga-classes" className="hover:text-white">Yoga Classes</Link></li>
               <li><Link to="/courses/pg-diploma-in-pulse-diagnosis" className="hover:text-white">Pulse Diagnosis</Link></li>
               <li><Link to="/courses/samagra-vaidyam-ayurveda-studies" className="hover:text-white">Samagra Vaidyam</Link></li>

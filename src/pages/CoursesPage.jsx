@@ -30,6 +30,16 @@ export function CoursesPage() {
       className={`flex flex-col justify-between rounded-lg border border-forest/15 bg-ivory/60 p-6 ${extraClass}`}
     >
       <div>
+        {course.image && (
+          <div className="mb-4 overflow-hidden rounded-md border border-forest/10 bg-white">
+            <img
+              src={course.image}
+              alt={course.title}
+              loading="lazy"
+              className="h-52 w-full object-cover object-top"
+            />
+          </div>
+        )}
         <div className="flex items-center justify-between gap-2 text-xs">
           <span className="font-semibold uppercase tracking-wider text-leaf">
             {course.category}
@@ -81,12 +91,12 @@ export function CoursesPage() {
     <>
       <Seo
         title="Courses & Training"
-        description="Explore all 12 educational programmes offered by Academy of Alchemists Foundation including Pulse Diagnosis, Siddha, Mudra Therapy, Thokkanam, Varma Kalai, Ayurveda, and Yoga."
+        description={`Explore all ${COURSES.length} educational programmes offered by Academy of Alchemists Foundation including Vasi Yogam, Pulse Diagnosis, Siddha, Mudra Therapy, Thokkanam, Varma Kalai, Ayurveda, and Yoga.`}
         canonicalPath="/courses"
       />
 
       <PageHero
-        eyebrow="12 Educational Programmes"
+        eyebrow={`${COURSES.length} Educational Programmes`}
         title="Courses & Training"
         description="Structured educational programmes rooted in Siddha, Ayurveda, Yoga, and traditional wellness disciplines."
         icon={BookOpen}

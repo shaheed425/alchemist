@@ -44,6 +44,15 @@ export function CourseDetailPage() {
       <section className="bg-white py-12 sm:py-16">
         <div className="container-editorial grid max-w-5xl gap-10 lg:grid-cols-12">
           <div className="space-y-8 lg:col-span-8">
+            {course.image && (
+              <div className="overflow-hidden rounded-xl border border-forest/15 bg-ivory">
+                <img
+                  src={course.image}
+                  alt={course.title}
+                  className="mx-auto max-h-[420px] w-full object-contain"
+                />
+              </div>
+            )}
             <div>
               <h2 className="font-serif text-2xl font-semibold text-forest">
                 Curriculum Overview

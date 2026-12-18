@@ -2,11 +2,11 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://alchemistback.vercel.app/api/:path*"
+      "destination": "https://alchemistback-three.vercel.app/api/:path*"
     },
     {
       "source": "/uploads/:path*",
-      "destination": "https://alchemistback.vercel.app/uploads/:path*"
+      "destination": "https://alchemistback-three.vercel.app/uploads/:path*"
     },
     {
       "source": "/(.*)",

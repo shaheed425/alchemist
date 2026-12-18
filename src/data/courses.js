@@ -1,6 +1,27 @@
 export const COURSES = [
   {
     id: 1,
+    slug: 'vasi-yogam-siva-rajayogam',
+    title: 'Vasi Yogam / Siva Rajayogam',
+    category: 'Yoga & Breath Science',
+    duration: '6 Days',
+    mode: 'Offline',
+    image: '/courses/vasi-yogam.webp',
+    eligibility: 'Open to sincere seekers and Yoga practitioners (Deeksha / initiation provided free of charge).',
+    shortDescription:
+      'Vasi Yogam is an ancient Pranayama-Dhyana technique used by Himalayan Yogis and South Indian Siddhars. A rare opportunity to learn these secret Tamil Traditional Yoga tools and techniques.',
+    curriculumOverview: [
+      'Ancient Siddha Yogic techniques',
+      'Traditional Siva Rajayoga methods',
+      'Specialised teachings from Tamil Masters',
+      'Deeksha / initiation is provided free of charge',
+    ],
+    responsibleLearning:
+      'Presented as a traditional contemplative, Pranayama-Dhyana, and cultural heritage discipline; not a medical treatment.',
+    certificationInfo: 'Certificate of completion (subject to verification).',
+  },
+  {
+    id: 2,
     slug: 'pg-diploma-in-pulse-diagnosis',
     title: 'PG Diploma in Pulse Diagnosis',
     category: 'Siddha & Diagnostics',
@@ -19,7 +40,7 @@ export const COURSES = [
     certificationInfo: 'Foundation completion certificate (subject to verification of assessment requirements).',
   },
   {
-    id: 2,
+    id: 3,
     slug: 'pg-diploma-in-alchemy-and-siddha-secrets',
     title: 'PG Diploma in Alchemy & Siddha Secrets',
     category: 'Siddha Heritage',
@@ -38,7 +59,7 @@ export const COURSES = [
     certificationInfo: 'Foundation completion certificate (subject to verification).',
   },
   {
-    id: 3,
+    id: 4,
     slug: 'mudra-therapy-basic-course',
     title: 'Mudra Therapy – Basic Course',
     category: 'Yoga & Mudra',
@@ -57,7 +78,7 @@ export const COURSES = [
     certificationInfo: 'Certificate of participation (subject to verification).',
   },
   {
-    id: 4,
+    id: 5,
     slug: 'diploma-in-mudra-therapy-advanced',
     title: 'Diploma in Mudra Therapy – Advanced',
     category: 'Yoga & Mudra',
@@ -76,7 +97,7 @@ export const COURSES = [
     certificationInfo: 'Diploma certificate upon completion (subject to verification).',
   },
   {
-    id: 5,
+    id: 6,
     slug: 'diploma-in-sara-yogam',
     title: 'Diploma in Sara Yogam',
     category: 'Yoga & Breath Science',
@@ -95,7 +116,7 @@ export const COURSES = [
     certificationInfo: 'Diploma certificate (subject to verification).',
   },
   {
-    id: 6,
+    id: 7,
     slug: 'alchemy-practicals',
     title: 'Alchemy Practicals',
     category: 'Siddha Heritage',
@@ -114,7 +135,7 @@ export const COURSES = [
     certificationInfo: 'Workshop completion record (subject to verification).',
   },
   {
-    id: 7,
+    id: 8,
     slug: 'pg-diploma-in-thokkanam',
     title: 'PG Diploma in Thokkanam',
     category: 'Traditional Bodywork',
@@ -133,7 +154,7 @@ export const COURSES = [
     certificationInfo: 'PG Diploma certificate (subject to verification).',
   },
   {
-    id: 8,
+    id: 9,
     slug: 'diploma-in-varma-kalai',
     title: 'Diploma in Varma Kalai',
     category: 'Traditional Bodywork',
@@ -152,7 +173,7 @@ export const COURSES = [
     certificationInfo: 'Diploma certificate (subject to verification).',
   },
   {
-    id: 9,
+    id: 10,
     slug: 'samagra-vaidyam-ayurveda-studies',
     title: 'Samagra Vaidyam: Ayurveda Studies',
     category: 'Ayurveda Studies',
@@ -171,7 +192,7 @@ export const COURSES = [
     certificationInfo: 'Certificate of completion (subject to verification).',
   },
   {
-    id: 10,
+    id: 11,
     slug: 'traditional-massage-course',
     title: 'Traditional Massage Course',
     category: 'Traditional Bodywork',
@@ -190,7 +211,7 @@ export const COURSES = [
     certificationInfo: 'Course certificate (subject to verification).',
   },
   {
-    id: 11,
+    id: 12,
     slug: 'yoga-basic-and-advanced-programmes',
     title: 'Yoga – Basic and Advanced Programmes',
     category: 'Yoga & Mudra',
@@ -210,7 +231,7 @@ export const COURSES = [
     isYogaDynamicLink: true,
   },
   {
-    id: 12,
+    id: 13,
     slug: 'emrt-advanced-programme',
     title: 'EMRT – Advanced Programme',
     category: 'Advanced Wellness',
